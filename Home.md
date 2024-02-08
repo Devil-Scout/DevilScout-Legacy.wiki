@@ -2,6 +2,6 @@ Welcome to the Devil Scout wiki, where FIRST Robotics Competition teams can find
 
 Please note that at this time, Devil Scout is in a closed beta stage of development. Usage is currently limited to beta testers invited by Team 1559. If your team is interested in trying it and reporting feedback, please contact us at [victorrobotics@gmail.com](mailto:victorrobotics@gmail.com).
 
-[[About]]
-[[Getting started]]
-[[Scouting]]
+- [[About]]
+- [[Getting started]]
+- [[Scouting]]
