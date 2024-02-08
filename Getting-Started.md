@@ -2,9 +2,7 @@ This page handles the setup you'll need to start using our app.
 
 > You won't be able to complete these steps until we register your team into the system.
 
-# Your first user
-
-Once we have registered your team, you should receive an email from us with a username and password for your setup account, as well as links to our iOS TestFlight and Android Play Store download pages. Install the app on any mobile device, and then you can start by changing the default name and password on the setup account using the steps below:
+Once we have registered your team, you should receive an email from us with a username and password for your setup account, as well as links to our iOS TestFlight and Android Play Store download pages. Install the app on any mobile device, and then you can start by changing the default name and password on the setup account.
 
 1. Select a member of your team to become the first administrator. In addition to submitting and analyzing scouting data, this user will also be able to reset passwords, add and delete users, and change your team's current event.
 
@@ -18,7 +16,4 @@ Once we have registered your team, you should receive an email from us with a us
 
 > Your new password must be at least 8 characters. Be sure to remember it, as you'll need it to log into this account again!
 
-Congratulations! You've just created your first user! Now, let's create some more.
-
-# Adding users
-
+Congratulations! You've just created your first user! Now, head to (DOESN'T EXIST)[null] to see how to add more.
