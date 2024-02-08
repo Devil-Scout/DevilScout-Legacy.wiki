@@ -4,7 +4,7 @@ In late 2023, developers Nolan Martin and Xander Bhalla proposed creating an onl
 
 # Data pooling
 
-The purpose of this app is to create a scouting solution for smaller teams with fewer resources. We don't just want to make it accessible; we want to make it both easy and powerful. Therefore, one of the main features of this app is that all of the scouting data at an event is pooled together, regardless of who submitted it. More data leads to more accurate statistics, benefitting everyone involved.
+One of the primary purposes of this app is to create a scouting solution for smaller teams with fewer resources. We don't just want to make it accessible; we want to make it both easy and powerful. Therefore, one of the main features of this app is that all of the scouting data at an event is pooled together, regardless of who submitted it. More data leads to more accurate statistics, benefitting everyone involved.
 
 We understand that some teams may feel uneasy about sharing their data with others, and we are developing systems to mitigate the potential issues that this can cause. For initial testing however, we are trusting our closed-beta teams to act in a graciously professional manner. This means the following:
 
