@@ -51,3 +51,17 @@ If necessary, admins can delete members of their team.
 2. At the bottom of the page, tap the delete button, and confirm your change in the dialog.
 
 That's it! The user's account has been permanently deleted, and they will be logged out immediately from all devices.
+
+# Changing your event
+
+Before scouting, you'll need to choose which event your team is attending, so the app can display the correct teams and matches.
+
+1. At the top of the management page, tap the event selection button.
+
+2. From the list that appears, find your desired event. The list is ordered by date, but you can also filter it using the search button at the top of the screen.
+
+3. Tap on your desired event, and confirm the change.
+
+> You and your team's users will be immediately logged out, so the app can refresh all of the data.
+
+That's it! Your team is all set up for your next competition.
