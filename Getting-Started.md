@@ -16,4 +16,4 @@ Once we have registered your team, you should receive an email from us with a us
 
 > Your new password must be at least 8 characters. Be sure to remember it, as you'll need it to log into this account again!
 
-Congratulations! You've just created your first user! Now, head to (DOESN'T EXIST)[null] to see how to add more.
+Congratulations! You've just created your first user! Now, head to [[Management]] to see how to add more.
