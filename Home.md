@@ -6,3 +6,4 @@ Please note that at this time, Devil Scout is in a closed beta stage of developm
 - [[Getting started]]
 - [[Management]]
 - [[Scouting]]
+- [[Analysis]]
