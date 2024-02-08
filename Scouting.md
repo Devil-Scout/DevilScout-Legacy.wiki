@@ -1,4 +1,4 @@
-This page handles the process of submitting scouting data for analysis, through each of three categories. But first, some general information.
+This page handles the process of submitting scouting data for analysis, through three different methods: match, pit, and drive team. But first, some general information.
 
 # Answering questions
 
@@ -18,7 +18,11 @@ Upon submission, your response is uploaded to our servers, and will be processed
 
 # Match scouting
 
-Match scouting is almost universal across FRC, and is the most frequent action within this app. Before you can answer questions though, you'll need to select a match to scout.
+Match scouting is almost universal across FRC, and is the most frequent action within this app. Scouters watch events during matches, and record the actions of a single robot at a time. Typically, teams will have as many scouters watching matches as there are robots (usually 6).
+
+> These questions generally measure the real-world abilities of a robot, and are weighted very heavily in analysis.
+
+Before you can answer questions though, you'll need to select a match to scout.
 
 1. Via the main menu, head to the match selection screen by tapping "Scout - Matches".
 
@@ -33,3 +37,35 @@ Match scouting is almost universal across FRC, and is the most frequent action w
 3. Tap which robot you want to scout from the dialog that appears.
 
 That's it! Now, answer the scouting questions and submit your response.
+
+# Pit scouting
+
+Pit scouting is another very common type of scouting, taking place not on the field, but in pits. Scouters approach other teams' pits, and ask questions to senior members (often the drive team or pit crew). As this method doesn't have a time constraint, teams will usually dedicate fewer resources to this task, but complete it over the course of qualifications (or even practice matches).
+
+> These questions are typically less focused on a robot's performance, instead asking about its specifications and the team's strategy.
+
+Before you can answer questions though, you'll need to select a team to scout.
+
+1. Via the main menu, head to the pit selection screen by tapping "Scout - Pits".
+
+2. The list shows the teams at your event, sorted by team number. Tap one to select it.
+
+> If your list doesn't show any teams, it may be because The Blue Alliance doesn't have your event's team list. Ask your event organizers to [upload that information to TBA](https://www.thebluealliance.com/add-data) in order to use Devil Scout.
+
+That's it! Now, answer the scouting questions and submit your response.
+
+# Drive team scouting
+
+Drive team scouting is a new method developed by Team 1559, designed specifically for drive teams rather than normal scouters. After finishing their match, drive teams submit feedback on their alliance partners. Unlike the other methods, the list of questions is shown once per partner (typically twice).
+
+> These questions don't ask about the team's robot at all. Instead, they determine how well teams work with their partners, an often-overlooked statistic.
+
+Before you can answer questions though, you'll need to select a match to scout.
+
+1. Via the main menu, head to the pit selection screen by tapping "Scout - Drive Team".
+
+2. The list shows only the matches your team participates in, chronologically. Tap one to select it.
+
+> If your list doesn't show any matches, it may be because The Blue Alliance doesn't have your match schedule. Ask your event organizers to [upload that information to TBA](https://www.thebluealliance.com/add-data) in order to use Devil Scout.
+
+That's it! Now, answer the scouting questions for each of your partners and submit your response.
