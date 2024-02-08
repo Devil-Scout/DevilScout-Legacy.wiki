@@ -18,7 +18,7 @@ We understand that some teams may feel uneasy about sharing their data with othe
 
 - **Keep your access private**
 
-  We selected our closed-beta teams specifically because we have close relationships and will work together to solve your problems as they arise. While we are planning a public release soon, we ask that you don't share your access to this app with members of other teams.
+  We selected our closed-beta teams specifically because we have close relationship, and we will work together to solve your problems as they arise. While we are planning a public release soon, we ask that you don't share your access to this app with members of other teams.
 
   > This doesn't mean you can't demo the app and show it off; we'd love the publicity! Just don't let them use it for you.
 
