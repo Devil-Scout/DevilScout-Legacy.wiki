@@ -2,7 +2,7 @@ All of these actions can be found on the management page, accessed by tapping on
 
 > Only team administrators have the option to view this page.
 
-# Add users
+# Adding users
 
 Each of your scouters should be assigned a unique account from which they can collect and analyze data.
 
@@ -14,9 +14,26 @@ Each of your scouters should be assigned a unique account from which they can co
 
 > The password must be at least 8 characters. Be sure to remember it!
 
-> You can't make this user an administrator when registering them; see [Edit users](#edit-users).
+> You can't make this user an administrator while registering them; see [Editing users](#editing-users).
 
 That's it! The new user is active, and can log in from any device.
 
-# Edit users
+# Editing users
 
+Admins have the ability to modify other users' information, including resetting their password or making them an administrator.
+
+> Admins can't edit other admins; ask them to edit their own information.
+
+> If you need to edit an admin account without logging into it (such as resetting their password), please contact us to handle your request.
+
+1. From the list of users, tap the one you want to modify.
+
+> You can't modify your own account from this page; see [DOESN'T EXIST](null).
+
+2. Make your desired changes, then click the blue checkmark to save.
+
+> Passwords must be at least 8 characters
+
+That's it! Your changes will take effect the next time the user logs in.
+
+> Password changes will invalidate the user's sessions from all devices, immediately logging them out.
