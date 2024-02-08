@@ -1,6 +1,9 @@
-| [[Home]] |
-|-|
-| [[About]] |
-| [[Getting Started]] |
-| [[Management]] |
-| [[Scouting]] |
+[[Home]]
+
+[[About]]
+
+[[Getting Started]]
+
+[[Management]]
+
+[[Scouting]]
