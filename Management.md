@@ -37,3 +37,17 @@ Admins have the ability to modify other users' information, including resetting 
 That's it! Your changes will take effect the next time the user logs in.
 
 > Password changes will invalidate the user's sessions from all devices, immediately logging them out.
+
+# Deleting users
+
+If necessary, admins can delete members of their team.
+
+> This action is **IRREVERSIBLE**! All user information will be permanently deleted from our servers. Any scouting data they submitted will remain, but it is unlinked from the user's identity.
+
+> Admins can't delete other admins; have the admin delete their own account, or contact us to complete your request.
+
+1. From the list of users, tap the one you want to delete.
+
+2. At the bottom of the page, tap the delete button, and confirm your change in the dialog.
+
+That's it! The user's account has been permanently deleted, and they will be logged out immediately from all devices.
