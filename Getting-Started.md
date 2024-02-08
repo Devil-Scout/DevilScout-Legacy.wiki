@@ -2,7 +2,7 @@ This page handles the setup you'll need to start using our app.
 
 > You won't be able to complete these steps until we register your team into the system.
 
-## Your first user
+# Your first user
 
 Once we have registered your team, you should receive an email from us with a username and password for your setup account, as well as links to our iOS TestFlight and Android Play Store download pages. Install the app on any mobile device, and then you can start by changing the default name and password on the setup account using the steps below:
 
@@ -20,5 +20,5 @@ Once we have registered your team, you should receive an email from us with a us
 
 Congratulations! You've just created your first user! Now, let's create some more.
 
-## Adding users
+# Adding users
 
